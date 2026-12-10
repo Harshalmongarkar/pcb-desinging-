@@ -3,10 +3,10 @@
 A round PCB designed in KiCad. It uses a light sensor (LDR) with an 8-pin IC and an LED, powered by a coin cell.
 
 ## Front View
-![PCB front view](/pcb-front.png)
+![PCB front view](pcb-front.png)
 
 ## Back View
-![PCB back view](/pcb-back.png)
+![PCB back view](pcb-back.png)
 
 ## Main Components
 | Component | Quantity |
