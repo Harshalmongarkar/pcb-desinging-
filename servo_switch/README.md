@@ -28,21 +28,21 @@ A PCB designed in KiCad to control two servo motors with an ESP32-C3 Mini, power
 
 ## Schematic
 
-![Schematic](images/Screenshot%202026-12-25%20184847.webp)
+![Schematic](photos/Screenshot%202026-12-25%20184847.webp)
 
 ## PCB Layout
 
-![PCB Layout](images/Screenshot%202026-12-25%20184651.webp)
+![PCB Layout](photos/Screenshot%202026-12-25%20184651.webp)
 
 ## 3D View
 
 ### Front
 
-![3D Front View](images/Screenshot%202026-12-25%20184745.webp)
+![3D Front View](photos/Screenshot%202026-12-25%20184745.webp)
 
 ### Back
 
-![3D Back View](images/Screenshot%202026-12-25%20184810.webp)
+![3D Back View](photos/Screenshot%202026-12-25%20184810.webp)
 
 ## Before manufacturing
 
