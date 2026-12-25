@@ -44,14 +44,7 @@ A PCB designed in KiCad to control two servo motors with an ESP32-C3 Mini, power
 
 ![3D Back View](photos/Screenshot%202026-12-25%20184810.png)
 
-## Before manufacturing
 
-- [ ] Change J1, J2 and J3 to 2.54 mm pitch headers. The current footprints are too fine for servo plugs.
-- [ ] Match J1 to the breakout board's pin count and printed pin order (the schematic has 5 pins).
-- [ ] Review the buck converter. With only 5 V input, it cannot provide a regulated 5 V output.
-- [ ] Check that SW1's footprint and current rating match the real switch.
-- [ ] Correct the Servo(1) / Servo(2) labels.
-- [ ] Run DRC until there are no errors or unconnected items.
 
 ## Tools
 
