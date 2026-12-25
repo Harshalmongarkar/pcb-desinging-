@@ -28,35 +28,21 @@ A PCB designed in KiCad to control two servo motors with an ESP32-C3 Mini, power
 
 ## Schematic
 
-![Schematic](images/schematic.png)
+![Schematic](images/Screenshot%202026-12-25%20184847.webp)
 
 ## PCB Layout
 
-![PCB layout](images/pcb_layout.png)
+![PCB Layout](images/Screenshot%202026-12-25%20184651.webp)
 
 ## 3D View
 
 ### Front
 
-![3D front view](images/3d_front.png)
+![3D Front View](images/Screenshot%202026-12-25%20184745.webp)
 
 ### Back
 
-![3D back view](images/3d_back.png)
-
-## Custom Symbol and Footprints
-
-### ESP32-C3 symbol
-
-![ESP32-C3 symbol](images/esp32_symbol.png)
-
-### ESP32-C3 footprint
-
-![ESP32-C3 footprint](images/esp32_footprint.png)
-
-### Mini buck converter footprint
-
-![Buck converter footprint](images/buck_footprint.png)
+![3D Back View](images/Screenshot%202026-12-25%20184810.webp)
 
 ## Before manufacturing
 
