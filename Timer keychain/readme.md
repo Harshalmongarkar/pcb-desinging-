@@ -5,16 +5,16 @@ A heart-shaped LED blinker on a square PCB, designed in KiCad. A TLC555 timer dr
 **Status:** Work in progress. Design only, not yet fabricated or tested.
 
 ## Schematic
-![Schematic](schematic.png)
+![Schematic](<Photos/Screenshot 2026-12-29 182002.png>)
 
 ## PCB Layout
-![PCB layout](pcb_layout.png)
+![PCB layout](<Photos/Screenshot 2026-12-29 121525.png>)
 
-## 3D View
+## 3D Front View (LEDs)
+![3D front view](<Photos/Screenshot 2026-12-29 121538.png>)
 
-| Front | Back |
-|---|---|
-| ![3D front view](3d_front.png) | ![3D back view](3d_back.png) |
+## 3D Back View (Components and Battery)
+![3D back view](<Photos/Screenshot 2026-12-29 181938.png>)
 
 ## How It Works
 1. The TLC555 runs in astable mode and blinks at about 1.4 Hz (calculated).
